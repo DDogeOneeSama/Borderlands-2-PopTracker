@@ -7,7 +7,7 @@ Currently a major WIP with the BL2 Archipelago not even being complete yet.
 - Pretty much everything you'd expect from a PopTracker as of BouncyLootGod v0.5.5
 
 # WIP
-- Change tracker over to Universal Tracker (To make logic more accurate and save time while the logic is still constantly changing. This should also allow for support for Fully Unlocked Mode)
+- Change tracker over to [Universal Tracker](https://github.com/DDogeOneeSama/Borderlands-2-UT-PopTracker) (To make logic more accurate and save time while the logic is still constantly changing. This should also allow for support for Fully Unlocked Mode)
 
 # Credits
 - EdricY for the actual Borderlands 2 Archipelago https://github.com/EdricY/Bouncy-Loot-God  
